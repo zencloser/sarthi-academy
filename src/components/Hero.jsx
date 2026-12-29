@@ -134,13 +134,13 @@ export default function Hero() {
               />
             ) : (
               <video
-                src="/videos/sarthi-hero.mp4"
+                src="/videos/sarthi-hero-optimized.mp4"
                 poster="/images/image_1.webp"
                 autoPlay
                 muted
                 loop
                 playsInline
-                preload="metadata"
+                preload="auto"
                 aria-label="Illustrative student development montage"
                 tabIndex={0}
                 title="Click or press Enter to pause or resume"

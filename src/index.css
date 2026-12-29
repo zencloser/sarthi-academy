@@ -342,7 +342,6 @@ main section {
 .hero-visual {
     position: relative;
     isolation: isolate;
-    animation: heroReveal 1.1s ease 0.15s both;
 }
 
 .hero-orbit {
