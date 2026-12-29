@@ -1,6 +1,22 @@
+# Dependencies
 node_modules/
+
+# Production build
 dist/
+dist-ssr/
+
+# Environment variables
 .env*
 !.env.example
+*.local
+
+# Operating system files
 .DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Development tooling
 .github/modernize/
+.netlify/
