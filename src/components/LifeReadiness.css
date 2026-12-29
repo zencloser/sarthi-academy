@@ -1,0 +1,223 @@
+/* =========================================
+   ACADEMIC AND REAL-LIFE CAPABILITIES
+========================================= */
+
+.readiness-section {
+    position: relative;
+    padding: 70px 0;
+    background:
+        radial-gradient(
+            ellipse at 85% 20%,
+            rgba(51, 125, 120, 0.15),
+            transparent 55%
+        ),
+        #082C45;
+    color: var(--color-ivory);
+}
+
+.readiness-section > .container-shell {
+    width: min(1180px, calc(100% - 96px));
+}
+
+/* Section heading */
+
+.readiness-header {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 32px;
+}
+
+.readiness-header h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(28px, 2.8vw, 42px);
+    font-weight: 800;
+    line-height: 1.22;
+    letter-spacing: -0.04em;
+    color: var(--color-ivory);
+}
+
+.readiness-header h2 span {
+    display: block;
+    color: var(--color-gold);
+}
+
+.readiness-header > p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #d0dee7;
+    max-width: 470px;
+}
+
+/* Single cinematic composition */
+
+.readiness-comparison {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+}
+
+.readiness-panel {
+    position: relative;
+    min-height: 320px;
+    overflow: hidden;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+}
+
+.readiness-panel:last-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.readiness-panel > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+    z-index: -3;
+}
+
+.readiness-panel:hover > img {
+    transform: scale(1.045);
+}
+
+/* Gradient to preserve text readability */
+
+.readiness-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(8, 44, 69, 0.04) 0%,
+        rgba(8, 44, 69, 0.40) 35%,
+        rgba(8, 44, 69, 0.92) 74%,
+        #082C45 100%
+    );
+    z-index: -2;
+}
+
+/* Text overlay */
+
+.readiness-panel-content {
+    position: relative;
+    padding: 28px;
+    width: 100%;
+}
+
+.readiness-panel-content h3 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(21px, 2vw, 28px);
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    margin-bottom: 7px;
+}
+
+.readiness-subtitle {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--color-gold);
+    line-height: 1.6;
+}
+
+/* Capability labels */
+
+.readiness-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 17px;
+    padding: 0;
+    list-style: none;
+}
+
+.readiness-tags li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 100px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #edf3f5;
+    font-size: 11px;
+}
+
+.readiness-tags li::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--color-gold);
+}
+
+/* Connecting plus sign */
+
+.readiness-plus {
+    position: absolute;
+    z-index: 5;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-navy);
+    border: 1px solid rgba(226, 183, 90, 0.6);
+    border-radius: 50%;
+    color: var(--color-gold);
+}
+
+/* Final message */
+
+.readiness-outcome {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.readiness-operator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--color-gold);
+}
+
+.readiness-outcome strong {
+    color: var(--color-gold);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Reduced motion support */
+
+@media (prefers-reduced-motion: reduce) {
+    .readiness-panel > img {
+        transition: none;
+    }
+
+    .readiness-panel:hover > img {
+        transform: none;
+    }
+}

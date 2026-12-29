@@ -1,0 +1,334 @@
+/* =========================================
+   SARTHI ACADEMY — DARK THEME
+========================================= */
+
+:root[data-theme="dark"] {
+    --dark-bg: #0e2333;
+    --dark-surface: #142d3e;
+    --dark-card: #19384a;
+    --dark-text: #faf7ef;
+    --dark-muted: #c4d3da;
+    --dark-accent: #83c9b8;
+    --dark-border: rgba(255, 255, 255, 0.13);
+
+    color-scheme: dark;
+    background: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+[data-theme="dark"] .navbar-brand {
+    color: var(--dark-text);
+}
+
+[data-theme="dark"] .navbar-brand img {
+    background: var(--color-ivory);
+    border-radius: 50%;
+    padding: 3px;
+}
+
+[data-theme="dark"] .site-header.scrolled .navbar-layout > a:first-child,
+[data-theme="dark"] .glass-nav,
+[data-theme="dark"] .site-header.scrolled .glass-nav,
+[data-theme="dark"] .theme-toggle {
+    background: rgba(20, 45, 62, 0.94);
+    border-color: var(--dark-border);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="dark"] .nav-link {
+    color: var(--dark-muted);
+}
+
+[data-theme="dark"] .nav-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--dark-text);
+}
+
+[data-theme="dark"] .nav-link.active {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .mentor-btn,
+[data-theme="dark"] .site-header.scrolled .mentor-btn {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .mentor-btn svg {
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .theme-toggle {
+    color: var(--color-gold);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+[data-theme="dark"] .hero-atmosphere {
+    background:
+        radial-gradient(
+            ellipse at 85% 40%,
+            rgba(51, 125, 120, 0.25),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 10% 75%,
+            rgba(226, 183, 90, 0.06),
+            transparent 50%
+        ),
+        var(--dark-bg);
+}
+
+[data-theme="dark"] .hero-orbit {
+    background: rgba(131, 201, 184, 0.12);
+}
+
+[data-theme="dark"] .hero-title {
+    color: var(--dark-text);
+}
+
+[data-theme="dark"] .hero-title span,
+[data-theme="dark"] .hero-title .hero-rotating-text,
+[data-theme="dark"] .hero-eyebrow {
+    color: var(--dark-accent);
+}
+
+[data-theme="dark"] .hero-eyebrow span {
+    background: var(--dark-accent);
+}
+
+[data-theme="dark"] .hero-description {
+    color: var(--dark-muted);
+}
+
+[data-theme="dark"] .hero-watermark {
+    color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .hero-primary {
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .hero-primary svg {
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .hero-secondary {
+    border-color: var(--dark-accent);
+    color: var(--dark-text);
+}
+
+[data-theme="dark"] .hero-secondary:hover {
+    background: var(--dark-card);
+}
+
+/* =========================================
+   SECTION BACKGROUNDS
+========================================= */
+
+[data-theme="dark"] :is(
+    .pillars-section,
+    .parent-section,
+    .program-section,
+    .faq-section
+) {
+    background: var(--dark-bg);
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+[data-theme="dark"] :is(
+    .pillars-header h2,
+    .supporting-card h3,
+    .pillar-group-label,
+    .pillar-detail-content h3,
+    .pillar-example h4,
+    .parent-selection-header h2,
+    .parent-option-text h3,
+    .parent-pillar h4,
+    .parent-question,
+    .parent-suggestion h4,
+    .program-header h2,
+    .faq-header h2,
+    .faq-question
+) {
+    color: var(--dark-text);
+}
+
+/* =========================================
+   SECONDARY TEXT
+========================================= */
+
+[data-theme="dark"] :is(
+    .pillars-intro,
+    .foundation-summary p,
+    .supporting-card p,
+    .pillar-detail-description,
+    .pillar-example p,
+    .parent-intro,
+    .parent-option-text p,
+    .parent-description,
+    .parent-suggestion p,
+    .parent-result-footer > p,
+    .program-intro,
+    .program-hint,
+    .faq-intro,
+    .faq-answer
+) {
+    color: var(--dark-muted);
+}
+
+/* =========================================
+   ACCENT COLOURS
+========================================= */
+
+[data-theme="dark"] :is(
+    .pillars-eyebrow,
+    .pillar-interaction-hint,
+    .foundation-summary svg,
+    .supporting-icon,
+    .pillar-detail-category,
+    .parent-eyebrow,
+    .parent-selection-header h2 span,
+    .parent-option-arrow,
+    .parent-back,
+    .parent-pillar p,
+    .parent-suggestion h4 svg,
+    .program-eyebrow,
+    .program-header h2 span,
+    .faq-eyebrow,
+    .faq-header h2 span,
+    .faq-icon
+) {
+    color: var(--dark-accent);
+}
+
+/* =========================================
+   FIVE PILLARS
+========================================= */
+
+[data-theme="dark"] :is(
+    .foundation-card,
+    .supporting-card,
+    .pillar-detail,
+    .pillar-example
+) {
+    background: var(--dark-card);
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] :is(
+    .foundation-card.selected,
+    .supporting-card.selected
+) {
+    border-color: var(--dark-accent);
+}
+
+[data-theme="dark"] .supporting-card.selected {
+    background: #234b50;
+}
+
+[data-theme="dark"] .pillar-outcome {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+}
+
+/* =========================================
+   PARENT EXPLORATION TOOL
+========================================= */
+
+[data-theme="dark"] .parent-experience {
+    background:
+        radial-gradient(
+            ellipse at bottom,
+            rgba(51, 125, 120, 0.16),
+            transparent 70%
+        ),
+        var(--dark-surface);
+
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] :is(
+    .parent-question-option,
+    .parent-detail-layout,
+    .parent-suggestion
+) {
+    background: var(--dark-card);
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .parent-option-icon {
+    background: rgba(131, 201, 184, 0.12);
+    color: var(--dark-accent);
+}
+
+[data-theme="dark"] .parent-question-option:hover {
+    border-color: var(--dark-accent);
+}
+
+[data-theme="dark"] .parent-pillar {
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .parent-back:hover {
+    color: var(--color-gold);
+}
+
+[data-theme="dark"] .parent-result-footer a {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+[data-theme="dark"] :is(
+    .faq-list,
+    .faq-item
+) {
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .faq-question:hover,
+[data-theme="dark"] .faq-item.open .faq-question {
+    color: var(--dark-accent);
+}
+
+[data-theme="dark"] .faq-item.open .faq-icon {
+    background: var(--dark-accent);
+    color: var(--dark-bg);
+}
+
+/* Mobile navigation — dark mode */
+
+[data-theme="dark"] .mobile-menu-toggle {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .mobile-nav {
+    background: rgba(20, 45, 62, 0.97);
+    border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .mobile-nav-link {
+    color: var(--dark-text);
+}
+
+[data-theme="dark"] .mobile-nav-link.active {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}

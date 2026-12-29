@@ -1,0 +1,522 @@
+/* =========================================
+   FIVE PILLARS SECTION
+========================================= */
+
+.pillars-section {
+    padding: 100px 0;
+    background: var(--color-ivory);
+}
+
+/* Section header */
+
+.pillars-header {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: end;
+    gap: 50px;
+    margin-bottom: 44px;
+}
+
+.pillars-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-teal);
+    margin-bottom: 12px;
+}
+
+.pillars-header h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    color: var(--color-navy);
+}
+
+.pillars-intro {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--color-slate);
+    max-width: 470px;
+}
+
+/* Main layout */
+
+.pillars-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    align-items: start;
+    gap: 32px;
+}
+
+.pillar-group-label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.pillar-group-label::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.foundation-label::before {
+    background: var(--color-gold);
+}
+
+.supporting-label::before {
+    background: var(--color-teal);
+}
+
+/* Foundation cards */
+
+.foundation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.foundation-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #d8dcd3;
+    border-radius: 18px;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.25s, box-shadow 0.25s,
+                transform 0.25s;
+}
+
+.foundation-image {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.foundation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.foundation-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 35%,
+        rgba(8, 44, 69, 0.9)
+    );
+}
+
+.foundation-image h3 {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    color: white;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.foundation-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 17px;
+    flex: 1;
+}
+
+.foundation-summary p {
+    color: var(--color-slate);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.foundation-summary svg {
+    color: var(--color-teal);
+    flex-shrink: 0;
+}
+
+/* Connected supporting pillars */
+
+.pillar-bridge {
+    height: 36px;
+    background:
+        linear-gradient(#a5bdb1, #a5bdb1)
+            25% top / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            75% top / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            center / 66.7% 1px no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            16.66% bottom / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            50% bottom / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            83.33% bottom / 1px 50% no-repeat;
+}
+
+.supporting-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.supporting-card {
+    text-align: left;
+    padding: 17px;
+    border: 1px solid #d8dcd3;
+    border-radius: 16px;
+    background: #f0f1e9;
+    cursor: pointer;
+    transition: border-color 0.25s, box-shadow 0.25s,
+                transform 0.25s;
+}
+
+.supporting-icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-teal);
+    margin-bottom: 14px;
+}
+
+.supporting-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.supporting-card p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-slate);
+}
+
+/* Interaction */
+
+.foundation-card:hover,
+.supporting-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(8, 44, 69, 0.08);
+}
+
+.foundation-card:hover img {
+    transform: scale(1.06);
+}
+
+.foundation-card.selected,
+.supporting-card.selected {
+    border-color: var(--color-teal);
+    box-shadow: 0 0 0 2px rgba(51, 125, 120, 0.18);
+}
+
+.supporting-card.selected {
+    background: #e1ece5;
+}
+
+/* Final outcome */
+
+.outcome-bridge {
+    height: 30px;
+    background:
+        linear-gradient(#a5bdb1, #a5bdb1)
+            16.66% top / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            50% top / 1px 100% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            83.33% top / 1px 50% no-repeat,
+        linear-gradient(#a5bdb1, #a5bdb1)
+            center / 66.7% 1px no-repeat;
+}
+
+.pillar-outcome {
+    width: fit-content;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 24px;
+    border-radius: 100px;
+    background: var(--color-navy);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pillar-outcome span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-gold);
+}
+
+/* Dynamic detail card */
+
+.pillar-detail {
+    overflow: hidden;
+    border-radius: 20px;
+    background: white;
+    border: 1px solid #dedfd6;
+    box-shadow: 0 12px 30px rgba(8, 44, 69, 0.08);
+    margin-top: 25px;
+}
+
+.pillar-detail-image {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.pillar-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pillar-detail-content {
+    padding: 26px;
+    min-height: 270px;
+}
+
+.pillar-detail-category {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--color-teal);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pillar-detail-content h3 {
+    font-family: "Manrope", sans-serif;
+    font-size: 28px;
+    letter-spacing: -1px;
+    font-weight: 800;
+    color: var(--color-navy);
+    margin: 10px 0 14px;
+}
+
+.pillar-detail-description {
+    font-size: 14px;
+    color: var(--color-slate);
+    line-height: 1.8;
+}
+
+/* Real-life example */
+
+.pillar-example {
+    padding: 16px;
+    border-radius: 12px;
+    background: #f0f2e9;
+    margin-top: 20px;
+    border: 1px solid #e0e4d9;
+}
+
+.pillar-example h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--color-navy);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.pillar-example p {
+    font-size: 12px;
+    color: var(--color-slate);
+    line-height: 1.7;
+}
+
+.pillars-section button:focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pillars-section button,
+    .foundation-image img {
+        transition: none;
+    }
+
+    .foundation-card:hover,
+    .supporting-card:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   DESKTOP LAYOUT REFINEMENT
+========================================= */
+
+.pillars-section {
+    padding: 32px 0 64px;
+}
+
+.pillars-section > .container-shell {
+    width: min(1180px, calc(100% - 96px));
+}
+
+/* Balanced heading */
+
+.pillars-header {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    margin-bottom: 26px;
+    align-items: center;
+}
+
+.pillars-header h2 {
+    font-size: clamp(28px, 2.7vw, 42px);
+    line-height: 1.2;
+}
+
+.pillars-eyebrow {
+    margin-bottom: 8px;
+}
+
+.pillars-intro {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* More balanced columns */
+
+.pillars-layout {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 36px;
+}
+
+/* Smaller foundation cards */
+
+.foundation-grid {
+    gap: 14px;
+}
+
+.foundation-image {
+    height: clamp(110px, 20vh, 158px);
+    aspect-ratio: auto;
+}
+
+.foundation-image h3 {
+    font-size: 18px;
+    bottom: 12px;
+    left: 14px;
+}
+
+.foundation-summary {
+    padding: 12px 14px;
+    min-height: 50px;
+}
+
+.foundation-summary p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Supporting pillars */
+
+.pillar-bridge {
+    height: 26px;
+}
+
+.pillar-group-label {
+    margin-bottom: 8px;
+}
+
+.supporting-card {
+    padding: 14px;
+    border-radius: 14px;
+    min-height: 105px;
+}
+
+.supporting-icon {
+    margin-bottom: 10px;
+}
+
+.supporting-card h3 {
+    font-size: 16px;
+}
+
+.supporting-card p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.outcome-bridge {
+    height: 24px;
+}
+
+.pillar-outcome {
+    padding: 8px 20px;
+    font-size: 11px;
+}
+
+/* More compact detail panel */
+
+.pillar-detail {
+    margin-top: 23px;
+    border-radius: 18px;
+}
+
+.pillar-detail-image {
+    height: clamp(145px, 26vh, 205px);
+    aspect-ratio: auto;
+}
+
+.pillar-detail-content {
+    padding: 20px;
+    min-height: 240px;
+}
+
+.pillar-detail-content h3 {
+    font-size: 24px;
+    margin: 8px 0 10px;
+}
+
+.pillar-detail-description {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.pillar-example {
+    margin-top: 14px;
+    padding: 13px;
+}
+
+.pillar-example p {
+    line-height: 1.6;
+}
+
+/* Softer interactions */
+
+.foundation-card:hover,
+.supporting-card:hover {
+    transform: translateY(-2px);
+}
+
+.foundation-image img {
+    object-position: center 20%;
+}
+
+.pillar-detail-image img {
+    object-position: center 30%;
+}
